@@ -1,0 +1,68 @@
+// Online C++ compiler (editor)
+// Write and run C++ online using this editor.
+
+#include <iostream>
+using namespace std;
+
+// menu makanan
+string menuMakanan[5]={"Nasi Ayam Sayur","Sup Ayam Sayur","Ikan Bakar","Salad Sayur Telur","Oatmeal Pisang"};
+int hargaMakanan[5]={20000,15000,22000,15000,12000};
+int kaloriMakanan[5]={450,180,250,250,250};
+string menuMinuman[5]={"Jus Jeruk","Jus Alpukat","Jus Semangka","Susu Sapi","Infused Water Lemon"};
+int hargaMinuman[5]={8000,12000,8000,7000,5000};
+int kaloriMinuman[5]={110,200,75,150,5};
+int jumlah[10]={0};
+
+// void judul
+void judul(){
+    cout<<"===================================="<<endl;
+    cout<<"         DIGITAL FOOD MENU"<<endl;
+    cout<<"        FOOD AND DRINK ORDER"<<endl;
+    cout<<"===================================="<<endl;
+}
+
+// void tampilan menu
+void makanan(){
+    cout<<"=======      MAKANAN       ========="<<endl;
+    cout<<"              FOOD"<<endl;
+    cout<<"1. Nasi Ayam Sayur / Chicken Rice Rp20.000 (450 kcal)"<<endl;
+    cout<<"  * Nasi, ayam, dan sayuran"<<endl<<endl;
+    cout<<"2. Sup Ayam Sayur / Chicken Soup Rp15.000 (180 kcal)"<<endl;
+    cout<<"  * Ayam, wortel, kentang, dan kol"<<endl<<endl;
+    cout<<"3. Ikan Bakar / Grilled Fish Rp22.000 (250 kcal)"<<endl;
+    cout<<"  * Ikan bakar dengan bumbu sederhana"<<endl<<endl;
+    cout<<"4. Salad Sayur Telur / Egg vegetable salad Rp15.000 (250 kcal)"<<endl;
+    cout<<"  * Selada, tomat, timun, dan telur dengan paduan mayonaise yang segar"<<endl<<endl;
+    cout<<"5. Oatmeal Pisang / Banana oatmeal Rp12.000 (250 kcal)"<<endl;
+    cout<<"  * Oatmeal dengan potongan pisang"<<endl<<endl;
+}
+
+void minuman(){
+    cout<<"=======      MINUMAN       ========="<<endl;
+    cout<<"              DRINK"<<endl;
+    cout<< "1. Jus Jeruk / Orange juice Rp 8.000 (110 kcal)"<<endl;
+    cout<< "2. Jus Alpukat / Avocado juice Rp 12.000 (200 kcal)"<<endl;
+    cout<<"3. Jus Semangka / Watermelon juice Rp 8.000 (75 kcal)"<<endl;
+    cout<<"4. Susu Sapi / Cow Milk Rp 7.000 (150 kcal)"<<endl;
+    cout<<"5. Seduhan Air Lemon / Infused Water Lemon Rp 5.000 (5 kcal)"<<endl;
+    }
+
+
+// void inputan
+
+
+// void hitungan
+
+
+// void tampilan
+    
+
+int main() {
+    judul();
+    makanan();
+
+    system("pause");
+
+    
+    return 0;
+}
