@@ -49,7 +49,23 @@ void minuman(){
 
 
 // void inputan
+void inputan(){
+    int pilih, porsi;
 
+    // Input makanan
+    cout<<"===== PILIH MAKANAN ====="<<endl;
+    cout<< "Pilih nomor makanan (1-5): ";
+    cin>> pilih;
+
+    if(pilih >= 1 && pilih <= 5){
+        cout<< "Menu dipilih: "<< menuMakanan[pilih-1]<<endl;
+        cout<<"Masukkan jumlah porsi: ";
+        cin>> porsi;
+
+        jumlah[pilih-1] = porsi;
+    }else{
+        cout<<"Pilihan makanan tidak tersedia!"<< endl;
+}
 
 // void hitungan
 
