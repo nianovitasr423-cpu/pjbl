@@ -12,6 +12,7 @@ string menuMinuman[5]={"Jus Jeruk","Jus Alpukat","Jus Semangka","Susu Sapi","Inf
 int hargaMinuman[5]={8000,12000,8000,7000,5000};
 int kaloriMinuman[5]={110,200,75,150,5};
 int jumlah[10]={0};
+int pilih, porsi;
 
 // void judul
 void judul(){
@@ -49,23 +50,43 @@ void minuman(){
 
 
 // void inputan
-void inputan(){
-    int pilih, porsi;
+void inputMakanan(){
 
     // Input makanan
-    cout<<"===== PILIH MAKANAN ====="<<endl;
-    cout<< "Pilih nomor makanan (1-5): ";
-    cin>> pilih;
+    cout << "===== PILIH MAKANAN =====" << endl;
+    cout << "Pilih nomor makanan (1-5): ";
+    cin >> pilih;
 
     if(pilih >= 1 && pilih <= 5){
-        cout<< "Menu dipilih: "<< menuMakanan[pilih-1]<<endl;
-        cout<<"Masukkan jumlah porsi: ";
-        cin>> porsi;
-
+        cout << "Menu dipilih: " << menuMakanan[pilih-1] << endl;
+        cout << "Masukkan jumlah porsi: ";
+        cin >> porsi;
+        cout<<"Total Kalori:  "<<kaloriMakanan[pilih-1]<<endl;
+        cout<<"Harga Makanan:  "<<hargaMakanan[pilih-1]<<endl;
+        
         jumlah[pilih-1] = porsi;
     }else{
-        cout<<"Pilihan makanan tidak tersedia!"<< endl;
+        cout << "Pilihan makanan tidak tersedia!" << endl;
+    }
 }
+void inputMinuman(){
+    // void minuman
+    cout<<"===== PILIH MINUMAN ====="<<endl;
+    cout<<"Pilih nomor minuman(1-5):  ";
+    cin>>pilih;
+    if(pilih>= 1 && pilih <= 5){
+        cout<<"Menu dipilih : "<<menuMinuman[pilih-1]<<endl;
+        cout << "Masukkan jumlah porsi: ";
+        cin >> porsi;
+        cout<<"Total Kalori:  "<<kaloriMinuman[pilih-1]<<endl;
+        cout<<"Harga Makanan:  "<<hargaMinuman[pilih-1]<<endl;
+        jumlah[porsi-1]=porsi;
+    }
+    else{
+        cout<<" Pilihan Minuman tidak tersedia! "<<endl;
+    }
+}
+
 
 // void hitungan
 
@@ -76,9 +97,11 @@ void inputan(){
 int main() {
     judul();
     makanan();
-
+    inputMakanan();
+    minuman();
+    inputMinuman();
+    
     system("pause");
 
-    
     return 0;
 }
