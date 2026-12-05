@@ -41,6 +41,8 @@ void makanan(){
     cout<<"  * Selada, tomat, timun, dan telur dengan paduan mayonaise yang segar"<<endl<<endl;
     cout<<"5. Oatmeal Pisang / Banana oatmeal Rp12.000 (250 kcal)"<<endl;
     cout<<"  * Oatmeal dengan potongan pisang"<<endl<<endl;
+    system("pause");
+    system("cls");
 }
 
 void minuman(){
@@ -50,7 +52,9 @@ void minuman(){
     cout<< "2. Jus Alpukat / Avocado juice Rp 12.000 (200 kcal)"<<endl;
     cout<<"3. Jus Semangka / Watermelon juice Rp 8.000 (75 kcal)"<<endl;
     cout<<"4. Susu Sapi / Cow Milk Rp 7.000 (150 kcal)"<<endl;
-    cout<<"5. Seduhan Air Lemon / Infused Water Lemon Rp 5.000 (5 kcal)"<<endl;
+    cout<<"5. Seduhan Air Lemon / Infused Water Lemon Rp 5.000 (5 kcal)"<<endl<<endl;
+    system("pause");
+    system("cls");
     }
 
 
@@ -70,9 +74,11 @@ void inputMakanan(){
         cout<<"Harga Makanan:  "<<hargaMakanan[pilih-1]<<endl;
         
         jumlah[pilih-1] = porsi;
-    }else{
-        cout << "Pilihan makanan tidak tersedia!" << endl;
+    } else {
+        cout << "Pilihan makanan tidak tersedia!" <<endl<<endl;
     }
+    system("pause");
+    system("cls");
 }
 void inputMinuman(){
     // void minuman
@@ -88,8 +94,10 @@ void inputMinuman(){
         jumlah[porsi-1]=porsi;
     }
     else{
-        cout<<" Pilihan Minuman tidak tersedia! "<<endl;
+        cout<<" Pilihan Minuman tidak tersedia! "<<endl<<endl;
     }
+    system("pause");
+    system("cls");
 }
 
 
