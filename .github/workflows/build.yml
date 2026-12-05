@@ -1,0 +1,34 @@
+
+name: Build EXE
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Ambil source code
+        uses: actions/checkout@v4
+
+      - name: Siapkan compiler C++
+        uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: true
+          install: mingw-w64-x86_64-gcc
+          path-type: inherit
+
+      - name: Compile menjadi EXE
+        shell: msys2 {0}
+        run: |
+          g++ -std=c++17 -O2 -static -static-libgcc -static-libstdc++ main.cpp -o pjbl.exe
+
+      - name: Simpan file EXE
+        uses: actions/upload-artifact@v4
+        with:
+          name: pjbl-exe
+          path: pjbl.exe
