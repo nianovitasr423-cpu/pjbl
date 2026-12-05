@@ -2,6 +2,7 @@
 // Write and run C++ online using this editor.
 
 #include <iostream>
+#include <cstdlib>
 using namespace std;
 
 // menu makanan
@@ -12,14 +13,18 @@ string menuMinuman[5]={"Jus Jeruk","Jus Alpukat","Jus Semangka","Susu Sapi","Inf
 int hargaMinuman[5]={8000,12000,8000,7000,5000};
 int kaloriMinuman[5]={110,200,75,150,5};
 int jumlah[10]={0};
-int pilih, porsi;
+int pilih, porsi, input;
 
 // void judul
 void judul(){
     cout<<"===================================="<<endl;
     cout<<"         DIGITAL FOOD MENU"<<endl;
     cout<<"        FOOD AND DRINK ORDER"<<endl;
-    cout<<"===================================="<<endl;
+    cout<<"===================================="<<endl<<endl;
+    cout<<"Selamat datang di toko kami. Ketik 1 jika ingin pesan, ketik 0 jika tidak ingin pesan."<<endl;
+    cin>>input;
+    system("pause");
+    system("cls");
 }
 
 // void tampilan menu
@@ -100,8 +105,8 @@ int main() {
     inputMakanan();
     minuman();
     inputMinuman();
-    
     system("pause");
 
+    
     return 0;
 }
