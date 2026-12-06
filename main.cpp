@@ -274,7 +274,7 @@ void hitungan(){
 
     cout<<"=========================== TOTAL KESELURUHAN =========================="<<endl;
 
-    cout<<"Total Kalori                        : "
+    cout<<"Total Kalori                : "
         <<totalKaloriMakanan+totalKaloriMinuman
         <<" kcal"<<endl;
 
@@ -282,16 +282,16 @@ void hitungan(){
 
         diskon = total * 1 / 100;
 
-        cout<<"Total Harga                         : Rp"<<total<<endl;
-        cout<<"Diskon 1%                           : -Rp"<<diskon<<endl;
+        cout<<"Total Harga                 : Rp"<<total<<endl;
+        cout<<"Diskon 1%                   : -Rp"<<diskon<<endl;
 
         total = total - diskon;
 
     }
     else{
 
-        cout<<"Total Harga : Rp"<<total<<endl;
-        cout<<"Diskon : Tidak ada / There isn't any."<<endl;
+        cout<<"Total Harga                 : Rp"<<total<<endl;
+        cout<<"Diskon                      : Tidak ada / There isn't any."<<endl;
 
     }
 
@@ -368,7 +368,7 @@ int main(){
     cout<<"=========================================================================="<<endl;
     cout<<"              TERIMA KASIH TELAH BERBELANJA!"<<endl;
     cout<<"                    THANK YOU FOR SHOPPING!"<<endl;
-    cout<<"=========================================================================="<<endl;
+     cout<<"=========================================================================="<<endl;
 
     system("pause");
 
